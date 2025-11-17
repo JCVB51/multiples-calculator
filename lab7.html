@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Lab 7</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="container">
+      <h1>Enter a number:</h1>
+      <input
+        type="text"
+        name="Input"
+        id="userInput"
+        placeholder="e.g., 7"
+        inputmode="numeric"
+        pattern="[0-9]*"
+        autocomplete="off"
+        aria-describedby="helper"
+        aria-label="Enter a positive whole number"
+      />
+      <h1>Multiples:</h1>
+      <div id="multiples" aria-live="polite"></div>
+      <div id="helper" class="visually-hidden">
+        Results update automatically as you type.
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
